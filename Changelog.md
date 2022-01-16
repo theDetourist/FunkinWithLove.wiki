@@ -25,9 +25,22 @@
    - Animations for player arrows and opponent arrows when hitting a note.
    - Minor implementation of option saving using _inifile.lua_.
 
-**Changed**  
+   **Changed**  
    - Conductors now support safe frames. (unsure about this one yet, seems to work properly...?)
    - Song loading now sort notes properly, since FL2D treats chart lanes differently. (1-4 always cpu's, 5-8 always player's)
+</details>
+
+<details>
+   <summary>0.0.3 (01 / 16 / 22)</summary>
+
+   **New**  
+   - Initial sustain note support, they're properly drawn in the screen and can be hit, but don't work as planned yet.  
+   - Z-Indexing support using Deep by Nikaoto.  
+   - Camera support from the already used before, hump library.  
+   - Example stage using the Manor assets by PixelAves.  
+
+   **Changed**  
+   - Nothing.  
 </details>
 
 ----
