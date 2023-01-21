@@ -27,7 +27,7 @@
 
    **Changed**  
    - Conductors now support safe frames. (unsure about this one yet, seems to work properly...?)
-   - Song loading now sort notes properly, since FL2D treats chart lanes differently. (1-4 always cpu's, 5-8 always player's)
+   - Song loading now sort notes properly, since this engine treats chart lanes differently. (1-4 always cpu's, 5-8 always player's)
 </details>
 
 <details>
